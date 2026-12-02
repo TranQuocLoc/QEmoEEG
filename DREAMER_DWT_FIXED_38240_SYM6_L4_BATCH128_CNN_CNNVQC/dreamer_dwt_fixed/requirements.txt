@@ -1,0 +1,6 @@
+numpy
+scipy
+PyWavelets
+h5py
+scikit-learn
+torch

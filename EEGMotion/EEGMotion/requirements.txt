@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+pytest
+# torch is expected to already exist in conda env pytorch_py3.14.
+# No PennyLane/Qiskit is required: the 6-qubit statevector VQC is implemented in PyTorch.

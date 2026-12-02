@@ -1,0 +1,37 @@
+
+============================================================
+CNN Baseline
+============================================================
+Parameters (M)       : 0.019556
+Trainable Params (M)  : 0.019556
+Model size (MB)      : 0.0746
+FLOPs/sample (G)      : 0.017339
+Inference latency    : 0.7498 ms/sample
+Throughput           : 1333.74 samples/s
+Compute speed        : 23.1255 GFLOPs/s
+Output shape         : (1, 4)
+
+============================================================
+CNN-VQC
+============================================================
+Parameters (M)       : 0.019348
+Trainable Params (M)  : 0.019348
+Model size (MB)      : 0.0738
+FLOPs/sample (G)      : 0.017339
+Inference latency    : 4.3435 ms/sample
+Throughput           : 230.23 samples/s
+Compute speed        : 3.9918 GFLOPs/s
+Output shape         : (1, 4)
+
+Accumulated confusion matrix: VQC-Channel
+[[362  10   7  13]
+ [ 13 342  20  17]
+ [ 11  14 348  19]
+ [ 18  32  14 328]]
+
+Confusion Matrix (%)
+--------------------------------
+['92.35%', '2.55%', '1.79%', '3.32%']
+['3.32%', '87.24%', '5.10%', '4.34%']
+['2.81%', '3.57%', '88.78%', '4.85%']
+['4.59%', '8.16%', '3.57%', '83.67%']
